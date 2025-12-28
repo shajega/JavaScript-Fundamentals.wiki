@@ -1,4 +1,3 @@
-# Teaching Philosophy & Course Design
 
 ## Teaching Philosophy
 
